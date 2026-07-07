@@ -42,7 +42,7 @@ sqlite-vec = "0.1.9"
 reqwest = { version = "0.12", features = ["rustls-tls", "json"], default-features = false }
 
 # Cryptography
-ed25519-dalek = { version = "2", features = ["serde"] }
+ed25519-dalek = { version = "3", features = ["serde"] }
 
 # Compression
 zstd = "0.13"
